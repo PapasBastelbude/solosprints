@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>solo-sprints</Name>
+  <Repository>solo-sprints:latest</Repository>
+  <Registry/>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support/>
+  <Project/>
+  <Overview>Solo Sprints ist eine mobile-first Solo-Scrum Web-App und PWA für Unraid mit Kanban-Board (iPhone Hoch- und Querformat), Fokus-Stoppuhr, Sprintplanung &amp; Refinement über die Google Gemini API, Ritualen, Sidequests sowie Google-Kalender-Auto-Push-Sync im LAN/Tailnet.</Overview>
+  <Category>Productivity: Tools:</Category>
+  <WebUI>http://[IP]:[PORT:8080]</WebUI>
+  <TemplateURL>false</TemplateURL>
+  <Icon>file:///mnt/user/appdata/solo-sprints/solo-sprints-icon.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI Port" Target="8080" Default="8080" Mode="tcp" Description="Port für die mobile Weboberfläche und API" Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+  <Config Name="Appdata Pfad" Target="/data" Default="/mnt/user/appdata/solo-sprints" Mode="rw" Description="Persistente SQLite-Datenbank" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/solo-sprints</Config>
+  <Config Name="Zeitzone (TZ)" Target="TZ" Default="Europe/Berlin" Mode="" Description="Zeitzone für Sprints, Rituale und Kalender-Events" Type="Variable" Display="always" Required="false" Mask="false">Europe/Berlin</Config>
+  <Config Name="Gemini API Key" Target="GEMINI_API_KEY" Default="" Mode="" Description="Optionaler Google Gemini API Key (kann alternativ auch direkt in der App unter Einstellungen hinterlegt werden)" Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="App-Passwort (optional)" Target="APP_PASSWORD" Default="" Mode="" Description="Optionales Passwort für den Zugriff außerhalb des Heimnetzes (leer lassen für direkten Zugang im LAN/Tailscale)" Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="Gemini Modell" Target="GEMINI_MODEL" Default="gemini-3.8-flash" Mode="" Description="Standard-Modell für Sprintplanung und Refinement" Type="Variable" Display="advanced" Required="false" Mask="false">gemini-3.8-flash</Config>
+  <Config Name="Öffentliche URL (optional)" Target="PUBLIC_URL" Default="" Mode="" Description="Optional, z. B. https://sprints.deine-domain.de (leer = automatische Erkennung aus dem Browser-Host)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Google OAuth Client ID (optional)" Target="GOOGLE_CLIENT_ID" Default="" Mode="" Description="Optional für direkten Push in Google Kalender &amp; Google Tasks" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Google OAuth Client Secret (optional)" Target="GOOGLE_CLIENT_SECRET" Default="" Mode="" Description="Optional für direkten Push in Google Kalender &amp; Google Tasks" Type="Variable" Display="advanced" Required="false" Mask="true"/>
+</Container>

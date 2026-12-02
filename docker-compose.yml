@@ -1,0 +1,25 @@
+services:
+  solo-sprints:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: solo-sprints:latest
+    container_name: solo-sprints
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    labels:
+      - "net.unraid.docker.webui=http://[IP]:[PORT:8080]"
+      - "net.unraid.docker.icon=file:///mnt/user/appdata/solo-sprints/solo-sprints-icon.png"
+    volumes:
+      - ./data:/data
+    environment:
+      - TZ=${TZ:-Europe/Berlin}
+      - PORT=8080
+      - DATA_DIR=/data
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.8-flash}
+      - APP_PASSWORD=${APP_PASSWORD:-}
+      - PUBLIC_URL=${PUBLIC_URL:-}
+      - GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID:-}
+      - GOOGLE_CLIENT_SECRET=${GOOGLE_CLIENT_SECRET:-}

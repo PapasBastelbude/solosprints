@@ -1,0 +1,41 @@
+{
+  "name": "Solo Sprints",
+  "short_name": "Solo Sprints",
+  "description": "Persönliches Solo-Scrum Board, Sprintplanung, Fokus-Stoppuhr & Rituale",
+  "start_url": "/?tab=today",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Schnellerfassung",
+      "short_name": "Erfassen",
+      "url": "/?capture=1"
+    },
+    {
+      "name": "Heute",
+      "short_name": "Heute",
+      "url": "/?tab=today"
+    },
+    {
+      "name": "Sprint Board",
+      "short_name": "Sprint",
+      "url": "/?tab=sprint"
+    }
+  ]
+}
