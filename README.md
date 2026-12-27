@@ -2,6 +2,10 @@
 
 Self-hosted Solo-Scrum web app & PWA for **Unraid (Docker)**, optimized for **iPhone** in portrait and landscape orientation, with **Google Gemini API** and **Google ecosystem integration**.
 
+... love what you see? 
+My caffeine systems runs on too much blood at the moment, so feel free to help out:
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/papasbastelbude)
+
 ## Features at a Glance
 
 - **Smartphone-Optimized Kanban Board**:
